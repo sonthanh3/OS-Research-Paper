@@ -1,7 +1,8 @@
 # OS-Research-Paper
 Repo for OS Research Paper storage. 
 
-Abstract
+**Abstract**
+
 Operating systems rely on virtual memory to run multiple processes when physical RAM is
 limited. When memory fills up, the kernel must decide which page to remove, and this decision
 is handled by the page replacement algorithm. This paper reviews the four classical algorithms
@@ -13,7 +14,7 @@ evidence shows that classical algorithms remain the foundation of modern researc
 adaptive and learning-based approaches are pushing the field toward algorithms that can adjust
 to workloads on their own.
 
-I. Introduction
+**I. Introduction**
 
 Modern hardware lets users run many applications at once, but physical RAM is almost never
 large enough to hold everything at the same time. To handle this, operating system kernels use
@@ -26,7 +27,7 @@ effect on system performance. This paper does not aim to define these algorithms
 instead looks at what research tells us about their strengths, weaknesses, and how they are still
 evolving today with the help of machine learning [1].
 
-II. Background: Virtual Memory and Page Fault
+**II. Background: Virtual Memory and Page Fault**
 
 The kernel manages virtual memory using a data structure called the page table, which maps
 virtual pages to physical frames. When a page is not found in the table's active mapping, the
@@ -36,7 +37,7 @@ run a page replacement algorithm to evict an existing page. This eviction step i
 rest of the paper. Figure 1 illustrates the full sequence of steps the kernel performs to handle a
 page fault.
 
-III. Core Page Replacement Algorithms
+**III. Core Page Replacement Algorithms**
 
 The four classical algorithms have been studied for decades and continue to serve as reference
 points in modern research. What makes them worth studying is not their mechanics, which are
@@ -68,7 +69,7 @@ implemented in a real system. Its value lies in being a benchmark. Researchers u
 how close real algorithms come to the theoretical best. Figure 2 illustrates how each algorithm
 chooses a page to evict.
 
-IV. Modern Research Directions
+**IV. Modern Research Directions**
 
 The classical algorithms handle general workloads reasonably well, but modern applications
 expose their weaknesses. Databases, large graph processing, and scientific workloads often
@@ -110,7 +111,7 @@ the OS.
 Together, these four approaches show how research is moving away from fixed, one-size-fits-all
 rules and toward algorithms that can respond to the workload in front of them.
 
-V. Conclusion
+**V. Conclusion**
 
 Page replacement remains one of the most studied problems in OS kernel research, and the
 reason is simple. Every improvement in eviction decisions has a direct effect on system
@@ -124,7 +125,7 @@ active area of research, and future systems are likely to blend classical struct
 and learning-based techniques.
 
 
-References
+**References**
 
 [1] H. Kim, "Learning-based page replacement scheme for efficient I/O processing," Scientific
 Reports, vol. 15, art. no. 4721, Feb. 2025.
